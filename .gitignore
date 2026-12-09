@@ -14,6 +14,7 @@ dist/
 downloads/
 eggs/
 .eggs/
+/mark85-dev-rc-1.zip
 lib/
 lib64/
 parts/
